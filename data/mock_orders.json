@@ -1,0 +1,5 @@
+﻿[
+  {"ecommerce_order_id": "EC-1001", "customer_name": "Acme Spa", "total_amount": 120000},
+  {"ecommerce_order_id": "EC-1002", "customer_name": "Retail Sur", "total_amount": 80000},
+  {"ecommerce_order_id": "EC-1003", "customer_name": "Distribuciones Norte", "total_amount": 46000}
+]
